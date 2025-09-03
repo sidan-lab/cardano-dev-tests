@@ -2,6 +2,9 @@
 
 Swap is a basic DApp on any blockchain, which allow people to swap tokens with others without trusting any intermediate.
 
+- Difficulty: Junior
+- Time: 1 day
+
 ## Tasks
 
 - Develop the Aiken smart contracts which allow people to:
